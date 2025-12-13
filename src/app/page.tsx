@@ -73,7 +73,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             <div className="md:col-span-5 relative aspect-[4/5] md:aspect-[3/4]">
               <Image 
-                src="https://images.unsplash.com/photo-1577896335477-2858506f48db?q=80&w=2098&auto=format&fit=crop"
+                src="/images/achievements/placeholder.webp"
                 alt="Fasilitas Belajar"
                 fill
                 className="object-cover"
@@ -83,7 +83,7 @@ export default function Home() {
               <Caption>Fasilitas</Caption>
               <h3 className="text-4xl font-heading mb-6">Ruang yang Aman</h3>
               <EditorialText className="mb-6">
-                Kami menyediakan area indoor yang sejuk untuk membaca dan area outdoor yang aman untuk aktivitas fisik. Setiap sudut dirancang dengan mempertimbangkan perspektif dan keamanan anak.
+                Ada area outdoor yang terbuka untuk bermain, membaca dan aman untuk aktivitas fisik. Setiap sudut dirancang dengan mempertimbangkan perspektif dan keamanan anak.
               </EditorialText>
               <Link href="/fasilitas" className="text-sm underline underline-offset-4 decoration-green-900/30 hover:decoration-green-900 transition-all">
                 Lihat Fasilitas

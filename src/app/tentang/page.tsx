@@ -21,7 +21,7 @@ export default function TentangPage() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
             <div className="md:col-span-5 relative aspect-square">
                <Image 
-                src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=2000&auto=format&fit=crop"
+                src="/images/hero/beranda-01.png"
                 alt="Sejarah RBRA"
                 fill
                 className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
@@ -58,7 +58,7 @@ export default function TentangPage() {
             </div>
             <div className="md:col-span-5 md:col-start-8 md:order-2 order-1 relative aspect-[4/5]">
                <Image 
-                src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?q=80&w=2069&auto=format&fit=crop"
+                src="/images/hero/tentang-tujuan.png"
                 alt="Visi RBRA"
                 fill
                 className="object-cover"

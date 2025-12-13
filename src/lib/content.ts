@@ -96,7 +96,7 @@ export const heroContent: HeroContent = {
   title: "RBRA Taman Bekapai",
   subtitle:
     "Ruang Belajar Ramah Anak - Tempat belajar, bermain, dan berkreasi untuk anak-anak Balikpapan",
-  backgroundImage: "https://images.unsplash.com/photo-1606092195730-5d7b9af1ef4d?q=80&w=2070&auto=format&fit=crop",
+  backgroundImage: "/images/hero/beranda-01.png",
   ctaText: "Pelajari Lebih Lanjut",
   ctaHref: "/tentang",
 };
@@ -121,14 +121,14 @@ export const facilities: Facility[] = [
     name: "Ruang Belajar",
     description:
       "Area belajar yang nyaman dengan perlengkapan edukatif untuk mendukung kegiatan pembelajaran anak-anak.",
-    image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2022&auto=format&fit=crop",
+    image: "/images/facilities/ruang-belajar.jpeg",
   },
   {
     id: "area-bermain",
     name: "Area Bermain",
     description:
       "Tempat bermain yang aman dengan berbagai permainan edukatif untuk mengembangkan motorik dan kreativitas anak.",
-    image: "https://images.unsplash.com/photo-1560759226-1483a2ebe7b7?q=80&w=2070&auto=format&fit=crop",
+    image: "/images/facilities/area-bermain.png",
   },
   {
     id: "pojok-baca",
@@ -137,27 +137,27 @@ export const facilities: Facility[] = [
       "Koleksi buku bacaan anak-anak untuk menumbuhkan minat baca dan literasi sejak dini.",
     image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=2098&auto=format&fit=crop",
   },
-  {
-    id: "area-kerajinan",
-    name: "Area Kerajinan",
-    description:
-      "Ruang khusus untuk kegiatan kerajinan tangan dan aktivitas kreatif anak-anak.",
-    image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=2070&auto=format&fit=crop",
-  },
-  {
-    id: "ruang-serbaguna",
-    name: "Ruang Serbaguna",
-    description:
-      "Area multifungsi untuk berbagai kegiatan kelompok, presentasi, dan acara edukatif.",
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop",
-  },
-  {
-    id: "taman-outdoor",
-    name: "Taman Outdoor",
-    description:
-      "Area terbuka di Taman Bekapai yang dapat digunakan untuk kegiatan luar ruangan dan permainan aktif.",
-    image: "https://images.unsplash.com/photo-1596464716127-f9a8759fa213?q=80&w=2070&auto=format&fit=crop",
-  },
+  // {
+  //   id: "area-kerajinan",
+  //   name: "Area Kerajinan",
+  //   description:
+  //     "Ruang khusus untuk kegiatan kerajinan tangan dan aktivitas kreatif anak-anak.",
+  //   image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=2070&auto=format&fit=crop",
+  // },
+  // {
+  //   id: "ruang-serbaguna",
+  //   name: "Ruang Serbaguna",
+  //   description:
+  //     "Area multifungsi untuk berbagai kegiatan kelompok, presentasi, dan acara edukatif.",
+  //   image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop",
+  // },
+  // {
+  //   id: "taman-outdoor",
+  //   name: "Taman Outdoor",
+  //   description:
+  //     "Area terbuka di Taman Bekapai yang dapat digunakan untuk kegiatan luar ruangan dan permainan aktif.",
+  //   image: "https://images.unsplash.com/photo-1596464716127-f9a8759fa213?q=80&w=2070&auto=format&fit=crop",
+  // },
 ];
 
 
@@ -169,7 +169,7 @@ export const activities: Activity[] = [
     description:
       "Pembelajaran tentang etika, sopan santun, dan perilaku positif untuk membentuk karakter anak yang baik.",
     category: "edukasi",
-    image: "/images/activities/edukasi-etika.jpg",
+    image: "/images/activities/placeholder.webp",
   },
   {
     id: "edukasi-sampah",
@@ -177,7 +177,7 @@ export const activities: Activity[] = [
     description:
       "Pengenalan cara memilah sampah berdasarkan jenisnya (organik, anorganik, B3) untuk menanamkan kesadaran lingkungan sejak dini.",
     category: "edukasi",
-    image: "/images/activities/edukasi-sampah.jpg",
+    image: "/images/activities/edukasi-pemilahan-sampah.webp",
   },
   {
     id: "edukasi-sejarah",
@@ -185,7 +185,7 @@ export const activities: Activity[] = [
     description:
       "Pembelajaran sejarah dengan metode yang menyenangkan untuk menumbuhkan rasa cinta tanah air.",
     category: "edukasi",
-    image: "/images/activities/edukasi-sejarah.jpg",
+    image: "/images/activities/pengenalan-sejarah.webp",
   },
   {
     id: "belajar-membaca",
@@ -193,7 +193,7 @@ export const activities: Activity[] = [
     description:
       "Kegiatan belajar membaca untuk anak-anak dengan pendekatan yang menyenangkan dan interaktif.",
     category: "edukasi",
-    image: "/images/activities/belajar-membaca.jpg",
+    image: "/images/activities/placeholder.webp",
   },
   // Kerajinan
   {
@@ -202,7 +202,7 @@ export const activities: Activity[] = [
     description:
       "Kegiatan kerajinan tangan membuat celengan dari bahan daur ulang untuk mengajarkan kreativitas dan kebiasaan menabung.",
     category: "kerajinan",
-    image: "/images/activities/membuat-celengan.jpg",
+    image: "/images/activities/placeholder.webp",
   },
   {
     id: "membuat-surat",
@@ -210,7 +210,7 @@ export const activities: Activity[] = [
     description:
       "Aktivitas menulis surat atau membuat kartu ucapan untuk melatih kemampuan menulis dan mengekspresikan perasaan.",
     category: "kerajinan",
-    image: "/images/activities/membuat-surat.jpg",
+    image: "/images/activities/membuat-surat.webp",
   },
   {
     id: "mewarnai",
@@ -218,7 +218,7 @@ export const activities: Activity[] = [
     description:
       "Kegiatan mewarnai gambar untuk mengembangkan kreativitas dan kemampuan motorik halus anak.",
     category: "kerajinan",
-    image: "/images/activities/mewarnai.jpg",
+    image: "/images/activities/placeholder.webp",
   },
   {
     id: "kerajinan-kertas",
@@ -226,7 +226,7 @@ export const activities: Activity[] = [
     description:
       "Membuat berbagai kreasi dari kertas seperti origami dan kolase untuk melatih ketelitian dan kreativitas.",
     category: "kerajinan",
-    image: "/images/activities/kerajinan-kertas.jpg",
+    image: "/images/activities/placeholder.webp",
   },
   // Permainan
   {
@@ -235,24 +235,24 @@ export const activities: Activity[] = [
     description:
       "Berbagai permainan yang dirancang untuk mengasah kemampuan berpikir dan kerjasama anak.",
     category: "permainan",
-    image: "/images/activities/permainan-edukatif.jpg",
+    image: "/images/activities/placeholder.webp",
   },
-  {
-    id: "permainan-tradisional",
-    name: "Permainan Tradisional",
-    description:
-      "Pengenalan dan praktik permainan tradisional Indonesia untuk melestarikan budaya lokal.",
-    category: "permainan",
-    image: "/images/activities/permainan-tradisional.jpg",
-  },
-  {
-    id: "permainan-kelompok",
-    name: "Permainan Kelompok",
-    description:
-      "Aktivitas bermain bersama untuk melatih kemampuan sosial, kerjasama, dan sportivitas anak.",
-    category: "permainan",
-    image: "/images/activities/permainan-kelompok.jpg",
-  },
+  // {
+  //   id: "permainan-tradisional",
+  //   name: "Permainan Tradisional",
+  //   description:
+  //     "Pengenalan dan praktik permainan tradisional Indonesia untuk melestarikan budaya lokal.",
+  //   category: "permainan",
+  //   image: "/images/activities/permainan-tradisional.jpg",
+  // },
+  // {
+  //   id: "permainan-kelompok",
+  //   name: "Permainan Kelompok",
+  //   description:
+  //     "Aktivitas bermain bersama untuk melatih kemampuan sosial, kerjasama, dan sportivitas anak.",
+  //   category: "permainan",
+  //   image: "/images/activities/permainan-kelompok.jpg",
+  // },
 ];
 
 
@@ -341,84 +341,84 @@ export const scheduleNote =
 export const galleryImages: GalleryImage[] = [
   {
     id: "gallery-1",
-    src: "/images/gallery/kegiatan-1.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Kegiatan belajar bersama di RBRA Taman Bekapai",
     caption: "Kegiatan belajar bersama",
     category: "edukasi",
   },
   {
     id: "gallery-2",
-    src: "/images/gallery/kegiatan-2.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Anak-anak mengikuti kegiatan mewarnai",
     caption: "Kegiatan mewarnai",
     category: "kerajinan",
   },
   {
     id: "gallery-3",
-    src: "/images/gallery/kegiatan-3.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Edukasi pemilahan sampah",
     caption: "Edukasi lingkungan",
     category: "edukasi",
   },
   {
     id: "gallery-4",
-    src: "/images/gallery/kegiatan-4.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Kegiatan kerajinan tangan membuat celengan",
     caption: "Membuat celengan",
     category: "kerajinan",
   },
   {
     id: "gallery-5",
-    src: "/images/gallery/kegiatan-5.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Permainan edukatif bersama",
     caption: "Permainan edukatif",
     category: "permainan",
   },
   {
     id: "gallery-6",
-    src: "/images/gallery/kegiatan-6.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Kegiatan belajar membaca",
     caption: "Belajar membaca",
     category: "edukasi",
   },
   {
     id: "gallery-7",
-    src: "/images/gallery/kegiatan-7.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Aktivitas bermain kelompok",
     caption: "Bermain bersama",
     category: "permainan",
   },
   {
     id: "gallery-8",
-    src: "/images/gallery/kegiatan-8.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Kegiatan membuat kartu ucapan",
     caption: "Membuat kartu ucapan",
     category: "kerajinan",
   },
   {
     id: "gallery-9",
-    src: "/images/gallery/fasilitas-1.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Ruang belajar RBRA Taman Bekapai",
     caption: "Ruang belajar",
     category: "fasilitas",
   },
   {
     id: "gallery-10",
-    src: "/images/gallery/fasilitas-2.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Area bermain RBRA Taman Bekapai",
     caption: "Area bermain",
     category: "fasilitas",
   },
   {
     id: "gallery-11",
-    src: "/images/gallery/fasilitas-3.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Pojok baca RBRA Taman Bekapai",
     caption: "Pojok baca",
     category: "fasilitas",
   },
   {
     id: "gallery-12",
-    src: "/images/gallery/taman-bekapai.jpg",
+    src: "/images/gallery/placeholder.webp",
     alt: "Suasana Taman Bekapai",
     caption: "Taman Bekapai",
     category: "fasilitas",
@@ -432,39 +432,39 @@ export const achievements: Achievement[] = [
     title: "Hasil Karya Mewarnai",
     description:
       "Koleksi hasil karya mewarnai dari anak-anak peserta kegiatan RBRA.",
-    image: "/images/achievements/mewarnai.jpg",
+    image: "/images/achievements/placeholder.webp",
   },
   {
     id: "karya-2",
     title: "Kerajinan Celengan",
     description:
       "Celengan kreatif hasil karya anak-anak dari bahan daur ulang.",
-    image: "/images/achievements/celengan.jpg",
+    image: "/images/achievements/placeholder.webp",
   },
   {
     id: "karya-3",
     title: "Kartu Ucapan Hari Guru",
     description:
       "Kartu ucapan yang dibuat anak-anak untuk memperingati Hari Guru.",
-    image: "/images/achievements/kartu-guru.jpg",
+    image: "/images/achievements/placeholder.webp",
   },
   {
     id: "karya-4",
     title: "Kreasi Origami",
     description: "Berbagai bentuk origami hasil kreativitas anak-anak RBRA.",
-    image: "/images/achievements/origami.jpg",
+    image: "/images/achievements/placeholder.webp",
   },
   {
     id: "karya-5",
     title: "Kolase Kertas",
     description: "Karya kolase dari potongan kertas warna-warni.",
-    image: "/images/achievements/kolase.jpg",
+    image: "/images/achievements/placeholder.webp",
   },
   {
     id: "karya-6",
     title: "Gambar Bebas",
     description: "Ekspresi kreativitas anak-anak melalui gambar bebas.",
-    image: "/images/achievements/gambar.jpg",
+    image: "/images/achievements/placeholder.webp",
   },
 ];
 
