@@ -96,7 +96,7 @@ export const heroContent: HeroContent = {
   title: "RBRA Taman Bekapai",
   subtitle:
     "Ruang Belajar Ramah Anak - Tempat belajar, bermain, dan berkreasi untuk anak-anak Balikpapan",
-  backgroundImage: "/images/hero/hero-bg.webp",
+  backgroundImage: "https://images.unsplash.com/photo-1606092195730-5d7b9af1ef4d?q=80&w=2070&auto=format&fit=crop",
   ctaText: "Pelajari Lebih Lanjut",
   ctaHref: "/tentang",
 };
@@ -121,42 +121,42 @@ export const facilities: Facility[] = [
     name: "Ruang Belajar",
     description:
       "Area belajar yang nyaman dengan perlengkapan edukatif untuk mendukung kegiatan pembelajaran anak-anak.",
-    image: "/images/facilities/ruang-belajar.jpg",
+    image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2022&auto=format&fit=crop",
   },
   {
     id: "area-bermain",
     name: "Area Bermain",
     description:
       "Tempat bermain yang aman dengan berbagai permainan edukatif untuk mengembangkan motorik dan kreativitas anak.",
-    image: "/images/facilities/area-bermain.jpg",
+    image: "https://images.unsplash.com/photo-1560759226-1483a2ebe7b7?q=80&w=2070&auto=format&fit=crop",
   },
   {
     id: "pojok-baca",
     name: "Pojok Baca",
     description:
       "Koleksi buku bacaan anak-anak untuk menumbuhkan minat baca dan literasi sejak dini.",
-    image: "/images/facilities/pojok-baca.jpg",
+    image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=2098&auto=format&fit=crop",
   },
   {
     id: "area-kerajinan",
     name: "Area Kerajinan",
     description:
       "Ruang khusus untuk kegiatan kerajinan tangan dan aktivitas kreatif anak-anak.",
-    image: "/images/facilities/area-kerajinan.jpg",
+    image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=2070&auto=format&fit=crop",
   },
   {
     id: "ruang-serbaguna",
     name: "Ruang Serbaguna",
     description:
       "Area multifungsi untuk berbagai kegiatan kelompok, presentasi, dan acara edukatif.",
-    image: "/images/facilities/ruang-serbaguna.jpg",
+    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop",
   },
   {
     id: "taman-outdoor",
     name: "Taman Outdoor",
     description:
       "Area terbuka di Taman Bekapai yang dapat digunakan untuk kegiatan luar ruangan dan permainan aktif.",
-    image: "/images/facilities/taman-outdoor.jpg",
+    image: "https://images.unsplash.com/photo-1596464716127-f9a8759fa213?q=80&w=2070&auto=format&fit=crop",
   },
 ];
 

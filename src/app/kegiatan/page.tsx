@@ -1,101 +1,47 @@
-import Card from "@/components/ui/Card";
-import SectionHeader from "@/components/ui/SectionHeader";
-import { activities, siteConfig, Activity } from "@/lib/content";
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Kegiatan",
-  description: `Berbagai kegiatan edukatif di ${siteConfig.name}. Program edukasi, kerajinan tangan, dan permainan untuk anak-anak.`,
-  openGraph: {
-    title: `Kegiatan - ${siteConfig.name}`,
-    description: `Berbagai kegiatan edukatif di ${siteConfig.name}. Program edukasi, kerajinan tangan, dan permainan untuk anak-anak.`,
-    type: "website",
-    locale: "id_ID",
-    siteName: siteConfig.name,
-  },
-};
-
-const categoryLabels: Record<Activity["category"], string> = {
-  edukasi: "Edukasi",
-  kerajinan: "Kerajinan",
-  permainan: "Permainan",
-};
-
-const categoryDescriptions: Record<Activity["category"], string> = {
-  edukasi:
-    "Kegiatan pembelajaran untuk mengembangkan pengetahuan dan karakter anak",
-  kerajinan:
-    "Aktivitas kreatif untuk melatih keterampilan motorik dan kreativitas",
-  permainan: "Permainan edukatif untuk mengasah kemampuan sosial dan kerjasama",
-};
-
-function groupActivitiesByCategory(
-  activities: Activity[]
-): Record<Activity["category"], Activity[]> {
-  return activities.reduce(
-    (acc, activity) => {
-      acc[activity.category].push(activity);
-      return acc;
-    },
-    {
-      edukasi: [],
-      kerajinan: [],
-      permainan: [],
-    } as Record<Activity["category"], Activity[]>
-  );
-}
+import Image from "next/image";
+import { activities } from "@/lib/content";
+import { Section, EditorialText, Caption } from "@/components/ui/design-system";
 
 export default function KegiatanPage() {
-  const groupedActivities = groupActivitiesByCategory(activities);
-  const categories: Activity["category"][] = [
-    "edukasi",
-    "kerajinan",
-    "permainan",
-  ];
-
   return (
-    <main className="min-h-screen">
-      {/* Page Header */}
-      <section className="bg-primary-50 py-12 md:py-16">
-        <div className="container mx-auto px-4">
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 text-center">
-            Kegiatan
-          </h1>
-          <p className="text-gray-600 text-center mt-4 max-w-2xl mx-auto">
-            Berbagai kegiatan edukatif yang diselenggarakan di RBRA Taman
-            Bekapai untuk mendukung tumbuh kembang anak
-          </p>
-        </div>
-      </section>
+    <div className="w-full bg-cream-50">
+      <div className="pt-32 pb-16 px-6 md:px-12">
+        <h1 className="text-editorial-h1 mb-6">Kegiatan</h1>
+        <p className="text-xl text-charcoal-500 max-w-2xl">
+          Kurikulum bermain kami dirancang untuk menstimulasi rasa ingin tahu.
+        </p>
+      </div>
 
-      {/* Activities by Category - Requirements 6.1, 6.2, 6.3, 6.4 */}
-      {categories.map((category) => (
-        <section
-          key={category}
-          className={`py-12 md:py-16 ${
-            category === "kerajinan" ? "bg-gray-50" : ""
-          }`}
-        >
-          <div className="container mx-auto px-4">
-            <SectionHeader
-              title={categoryLabels[category]}
-              subtitle={categoryDescriptions[category]}
-            />
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {groupedActivities[category].map((activity) => (
-                <Card
-                  key={activity.id}
-                  title={activity.name}
-                  description={activity.description}
-                  image={activity.image}
-                  variant="activity"
-                  category={categoryLabels[activity.category]}
+      <Section padding="small">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {activities.map((activity, index) => (
+            <div 
+              key={activity.id} 
+              className={`group flex flex-col ${index % 3 === 1 ? 'md:mt-12' : index % 3 === 2 ? 'md:mt-24' : ''}`}
+            >
+              <div className="relative aspect-[3/4] mb-6 overflow-hidden">
+                <Image
+                  src={activity.image || "/images/placeholder.jpg"}
+                  alt={activity.name}
+                  fill
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-              ))}
+                <div className="absolute inset-0 bg-green-900/0 group-hover:bg-green-900/10 transition-colors duration-500" />
+              </div>
+              
+              <div className="pr-4">
+                <Caption>{activity.category}</Caption>
+                <h3 className="text-2xl font-heading mb-3 leading-tight group-hover:underline decoration-1 underline-offset-4">
+                  {activity.name}
+                </h3>
+                <EditorialText className="text-sm text-charcoal-500">
+                  {activity.description}
+                </EditorialText>
+              </div>
             </div>
-          </div>
-        </section>
-      ))}
-    </main>
+          ))}
+        </div>
+      </Section>
+    </div>
   );
 }

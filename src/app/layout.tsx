@@ -1,38 +1,23 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
-import { siteConfig } from "@/lib/content";
+import Link from "next/link";
 
-const inter = Inter({
+const playfair = Playfair_Display({
+  variable: "--font-heading",
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-inter",
+});
+
+const inter = Inter({
+  variable: "--font-sans",
+  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: {
-    default: siteConfig.name,
-    template: `%s | ${siteConfig.name}`,
-  },
-  description: siteConfig.description,
-  keywords: [
-    "RBRA",
-    "Ruang Belajar Ramah Anak",
-    "Taman Bekapai",
-    "Balikpapan",
-    "Kota Layak Anak",
-    "Pendidikan Anak",
-  ],
-  authors: [{ name: siteConfig.name }],
-  openGraph: {
-    title: siteConfig.name,
-    description: siteConfig.description,
-    type: "website",
-    locale: "id_ID",
-    siteName: siteConfig.name,
-  },
+  title: "RBRA Taman Bekapai",
+  description: "Ruang Belajar Ramah Anak Taman Bekapai, Balikpapan",
 };
 
 export default function RootLayout({
@@ -42,21 +27,39 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id">
-      <body className={`${inter.variable} font-sans antialiased`}>
-        {/* Skip to main content link for keyboard users */}
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-100 focus:px-4 focus:py-2 focus:bg-primary-500 focus:text-white focus:rounded-md focus:outline-none focus:ring-2 focus:ring-primary-600"
-        >
-          Langsung ke konten utama
-        </a>
-        <div className="flex min-h-screen flex-col">
-          <Navbar />
-          <main id="main-content" className="flex-1" role="main">
-            {children}
-          </main>
-          <Footer />
-        </div>
+      <body
+        className={`${playfair.variable} ${inter.variable} antialiased min-h-screen flex flex-col bg-cream-50 text-charcoal-900`}
+      >
+        <header className="px-6 py-6 md:px-12 flex flex-col md:flex-row justify-between items-start md:items-center border-b border-cream-200">
+          <Link href="/" className="text-xl md:text-2xl font-heading font-bold text-green-900 tracking-tight mb-4 md:mb-0">
+            RBRA Taman Bekapai
+          </Link>
+          <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-charcoal-500">
+            <Link href="/" className="hover:text-green-900 transition-colors">Beranda</Link>
+            <Link href="/tentang" className="hover:text-green-900 transition-colors">Tentang</Link>
+            <Link href="/fasilitas" className="hover:text-green-900 transition-colors">Fasilitas</Link>
+            <Link href="/jadwal" className="hover:text-green-900 transition-colors">Jadwal</Link>
+            <Link href="/kegiatan" className="hover:text-green-900 transition-colors">Kegiatan</Link>
+            <Link href="/prestasi" className="hover:text-green-900 transition-colors">Prestasi</Link>
+            <Link href="/dokumentasi" className="hover:text-green-900 transition-colors">Dokumentasi</Link>
+          </nav>
+        </header>
+
+        <main className="flex-1 w-full">
+          {children}
+        </main>
+
+        <footer className="px-6 py-12 md:px-12 border-t border-cream-200 bg-cream-100 text-charcoal-500 text-sm">
+          <div className="max-w-screen-xl mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
+            <div className="max-w-xs">
+              <h3 className="font-heading text-lg font-bold text-green-900 mb-2">RBRA Taman Bekapai</h3>
+              <p>Ruang publik edukatif untuk anak-anak Balikpapan.</p>
+            </div>
+            <div className="text-right">
+             <p>© {new Date().getFullYear()} RBRA Taman Bekapai</p>
+            </div>
+          </div>
+        </footer>
       </body>
     </html>
   );

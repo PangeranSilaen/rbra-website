@@ -1,119 +1,73 @@
-import SectionHeader from "@/components/ui/SectionHeader";
+import Image from "next/image";
 import { aboutContent, siteConfig } from "@/lib/content";
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Tentang",
-  description: `Pelajari tentang sejarah, tujuan, dan lokasi ${siteConfig.name}. Ruang publik edukatif untuk anak-anak di Kota Balikpapan.`,
-  openGraph: {
-    title: `Tentang - ${siteConfig.name}`,
-    description: `Pelajari tentang sejarah, tujuan, dan lokasi ${siteConfig.name}. Ruang publik edukatif untuk anak-anak di Kota Balikpapan.`,
-    type: "website",
-    locale: "id_ID",
-    siteName: siteConfig.name,
-  },
-};
+import { Section, EditorialText, Caption } from "@/components/ui/design-system";
 
 export default function TentangPage() {
   return (
-    <main className="min-h-screen">
-      {/* Page Header */}
-      <section className="bg-primary-50 py-12 md:py-16">
-        <div className="container mx-auto px-4">
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 text-center">
-            Tentang RBRA Taman Bekapai
-          </h1>
-          <p className="text-gray-600 text-center mt-4 max-w-2xl mx-auto">
-            Mengenal lebih dekat Ruang Belajar Ramah Anak Taman Bekapai
-          </p>
-        </div>
-      </section>
+    <div className="w-full bg-cream-50">
+      {/* Header */}
+      <div className="pt-32 pb-16 px-6 md:px-12 border-b border-charcoal-900/10">
+        <h1 className="text-editorial-h1 mb-6">Tentang Kami</h1>
+        <p className="text-xl text-charcoal-500 max-w-2xl">
+          Membangun ruang aman untuk masa depan Balikpapan, satu anak pada satu waktu.
+        </p>
+      </div>
 
-      {/* Sejarah Section - Requirement 3.1 */}
-      <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4">
-          <SectionHeader
-            title="Sejarah"
-            subtitle="Perjalanan RBRA Taman Bekapai"
-          />
-          <div className="max-w-3xl">
-            <div className="bg-gray-50 border-l-4 border-primary-500 p-6 rounded-r-lg">
-              <p className="text-gray-700 leading-relaxed italic">
+      {/* Main Narrative - Alternating Layout */}
+      <Section padding="medium">
+        <div className="flex flex-col gap-32">
+          
+          {/* History Section */}
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+            <div className="md:col-span-5 relative aspect-square">
+               <Image 
+                src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=2000&auto=format&fit=crop"
+                alt="Sejarah RBRA"
+                fill
+                className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
+              />
+            </div>
+            <div className="md:col-span-6 md:col-start-7 pt-8">
+              <Caption>Latar Belakang</Caption>
+              <h2 className="text-3xl font-heading mb-6">Sebuah Inisiatif Kota</h2>
+              <EditorialText className="mb-6 whitespace-pre-wrap">
                 {aboutContent.history}
-              </p>
-              <p className="text-sm text-gray-500 mt-4">
-                Informasi sejarah lengkap akan diperbarui setelah konfirmasi
-                dari pengelola.
-              </p>
+              </EditorialText>
+              <EditorialText>
+                {aboutContent.location}
+              </EditorialText>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* Tujuan Section - Requirement 3.2 */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <SectionHeader
-            title="Tujuan"
-            subtitle="Misi dan tujuan keberadaan RBRA Taman Bekapai"
-          />
-          <div className="max-w-3xl">
-            <ul className="space-y-4">
-              {aboutContent.objectives.map((objective, index) => (
-                <li key={index} className="flex items-start gap-4">
-                  <span className="shrink-0 w-8 h-8 bg-primary-500 text-white rounded-full flex items-center justify-center font-semibold text-sm">
-                    {index + 1}
-                  </span>
-                  <p className="text-gray-700 leading-relaxed pt-1">
-                    {objective}
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* Lokasi Section - Requirement 3.3 */}
-      <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4">
-          <SectionHeader title="Lokasi" subtitle="Temukan RBRA Taman Bekapai" />
-          <div className="max-w-3xl">
-            <div className="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-              <div className="flex items-start gap-4">
-                <div className="shrink-0 w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center">
-                  <svg
-                    className="w-6 h-6 text-secondary-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                    />
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                    />
-                  </svg>
-                </div>
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">Alamat</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    {aboutContent.location}
-                  </p>
-                </div>
-              </div>
+           {/* Vision/Objectives Section - Reversed */}
+           <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+            <div className="md:col-span-6 md:order-1 order-2 pt-8">
+              <Caption>Tujuan Kami</Caption>
+              <h2 className="text-3xl font-heading mb-6">Apa yang Kami Perjuangkan</h2>
+              <EditorialText className="mb-6">
+                Kami percaya bahwa setiap anak berhak atas ruang publik yang tidak hanya ramah, tetapi juga memberdayakan.
+              </EditorialText>
+              <ul className="space-y-4">
+                {aboutContent.objectives.map((obj, idx) => (
+                  <li key={idx} className="flex gap-4 items-baseline group">
+                    <span className="font-heading text-green-900 font-bold text-lg">0{idx + 1}</span>
+                    <span className="text-charcoal-900 leading-relaxed group-hover:text-green-900 transition-colors">{obj}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="md:col-span-5 md:col-start-8 md:order-2 order-1 relative aspect-[4/5]">
+               <Image 
+                src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?q=80&w=2069&auto=format&fit=crop"
+                alt="Visi RBRA"
+                fill
+                className="object-cover"
+              />
             </div>
           </div>
+
         </div>
-      </section>
-    </main>
+      </Section>
+    </div>
   );
 }
