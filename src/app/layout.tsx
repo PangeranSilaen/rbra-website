@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
-import Link from "next/link";
+import Navbar from "@/components/layout/Navbar";
+import { siteConfig } from "@/lib/content";
 
 const playfair = Playfair_Display({
   variable: "--font-heading",
@@ -16,8 +17,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "RBRA Taman Bekapai",
-  description: "Ruang Belajar Ramah Anak Taman Bekapai, Balikpapan",
+  title: {
+    default: siteConfig.name,
+    template: `%s | ${siteConfig.name}`,
+  },
+  description: siteConfig.description,
 };
 
 export default function RootLayout({
@@ -30,22 +34,9 @@ export default function RootLayout({
       <body
         className={`${playfair.variable} ${inter.variable} antialiased min-h-screen flex flex-col bg-cream-50 text-charcoal-900`}
       >
-        <header className="px-6 py-6 md:px-12 flex flex-col md:flex-row justify-between items-start md:items-center border-b border-cream-200">
-          <Link href="/" className="text-xl md:text-2xl font-heading font-bold text-green-900 tracking-tight mb-4 md:mb-0">
-            RBRA Taman Bekapai
-          </Link>
-          <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-charcoal-500">
-            <Link href="/" className="hover:text-green-900 transition-colors">Beranda</Link>
-            <Link href="/tentang" className="hover:text-green-900 transition-colors">Tentang</Link>
-            <Link href="/fasilitas" className="hover:text-green-900 transition-colors">Fasilitas</Link>
-            <Link href="/jadwal" className="hover:text-green-900 transition-colors">Jadwal</Link>
-            <Link href="/kegiatan" className="hover:text-green-900 transition-colors">Kegiatan</Link>
-            <Link href="/prestasi" className="hover:text-green-900 transition-colors">Prestasi</Link>
-            <Link href="/dokumentasi" className="hover:text-green-900 transition-colors">Dokumentasi</Link>
-          </nav>
-        </header>
+        <Navbar />
 
-        <main className="flex-1 w-full">
+        <main className="flex-1 w-full pt-20">
           {children}
         </main>
 

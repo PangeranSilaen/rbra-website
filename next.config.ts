@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   },
   trailingSlash: true,
   reactCompiler: true,
+  devIndicators: false
 };
 
 export default nextConfig;
