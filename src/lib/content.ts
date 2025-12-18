@@ -169,7 +169,7 @@ export const activities: Activity[] = [
     description:
       "Pembelajaran tentang etika, sopan santun, dan perilaku positif untuk membentuk karakter anak yang baik.",
     category: "edukasi",
-    image: "/images/activities/placeholder.webp",
+    image: "/images/activities/ETIKA.webp",
   },
   {
     id: "edukasi-sampah",
@@ -185,7 +185,7 @@ export const activities: Activity[] = [
     description:
       "Pembelajaran sejarah dengan metode yang menyenangkan untuk menumbuhkan rasa cinta tanah air.",
     category: "edukasi",
-    image: "/images/activities/pengenalan-sejarah.webp",
+    image: "/images/activities/sejarah.webp",
   },
   {
     id: "belajar-membaca",
@@ -193,7 +193,7 @@ export const activities: Activity[] = [
     description:
       "Kegiatan belajar membaca untuk anak-anak dengan pendekatan yang menyenangkan dan interaktif.",
     category: "edukasi",
-    image: "/images/activities/placeholder.webp",
+    image: "/images/activities/membaca.webp",
   },
   // Kerajinan
   {
@@ -202,7 +202,7 @@ export const activities: Activity[] = [
     description:
       "Kegiatan kerajinan tangan membuat celengan dari bahan daur ulang untuk mengajarkan kreativitas dan kebiasaan menabung.",
     category: "kerajinan",
-    image: "/images/activities/placeholder.webp",
+    image: "/images/activities/celengan.webp",
   },
   {
     id: "membuat-surat",
@@ -218,7 +218,7 @@ export const activities: Activity[] = [
     description:
       "Kegiatan mewarnai gambar untuk mengembangkan kreativitas dan kemampuan motorik halus anak.",
     category: "kerajinan",
-    image: "/images/activities/placeholder.webp",
+    image: "/images/activities/mewarnai.webp",
   },
   {
     id: "kerajinan-kertas",
@@ -226,7 +226,7 @@ export const activities: Activity[] = [
     description:
       "Membuat berbagai kreasi dari kertas seperti origami dan kolase untuk melatih ketelitian dan kreativitas.",
     category: "kerajinan",
-    image: "/images/activities/placeholder.webp",
+    image: "/images/activities/kolase.webp",
   },
   // Permainan
   {
@@ -235,7 +235,7 @@ export const activities: Activity[] = [
     description:
       "Berbagai permainan yang dirancang untuk mengasah kemampuan berpikir dan kerjasama anak.",
     category: "permainan",
-    image: "/images/activities/placeholder.webp",
+    image: "/images/activities/bermain.webp",
   },
   // {
   //   id: "permainan-tradisional",
@@ -257,80 +257,80 @@ export const activities: Activity[] = [
 
 
 export const schedule: ScheduleItem[] = [
-  // Regular RBRA schedule (Senin-Jumat)
+  // Regular RBRA schedule (Senin-Kamis)
   {
     day: "Senin",
-    time: "08:00 - 12:00",
-    activity: "Kegiatan Belajar Pagi",
+    time: "19.00 - 21.00",
+    activity: "Kegiatan Belajar Malam",
     type: "regular",
   },
-  {
-    day: "Senin",
-    time: "14:00 - 17:00",
-    activity: "Kegiatan Belajar Sore",
-    type: "regular",
-  },
-  {
-    day: "Selasa",
-    time: "08:00 - 12:00",
-    activity: "Kegiatan Belajar Pagi",
-    type: "regular",
-  },
+  // {
+  //   day: "Senin",
+  //   time: "14:00 - 17:00",
+  //   activity: "Kegiatan Belajar Sore",
+  //   type: "regular",
+  // },
   {
     day: "Selasa",
-    time: "14:00 - 17:00",
-    activity: "Kegiatan Belajar Sore",
+    time: "19.00 - 21.00",
+    activity: "Kegiatan Belajar Malam",
     type: "regular",
   },
+  // {
+  //   day: "Selasa",
+  //   time: "14:00 - 17:00",
+  //   activity: "Kegiatan Belajar Sore",
+  //   type: "regular",
+  // },
   {
     day: "Rabu",
-    time: "08:00 - 12:00",
-    activity: "Kegiatan Belajar Pagi",
+    time: "19.00 - 21.00",
+    activity: "Kegiatan Belajar Malam",
     type: "regular",
   },
-  {
-    day: "Rabu",
-    time: "14:00 - 17:00",
-    activity: "Kegiatan Belajar Sore",
-    type: "regular",
-  },
-  {
-    day: "Kamis",
-    time: "08:00 - 12:00",
-    activity: "Kegiatan Belajar Pagi",
-    type: "regular",
-  },
+  // {
+  //   day: "Rabu",
+  //   time: "14:00 - 17:00",
+  //   activity: "Kegiatan Belajar Sore",
+  //   type: "regular",
+  // },
   {
     day: "Kamis",
-    time: "14:00 - 17:00",
-    activity: "Kegiatan Belajar Sore",
+    time: "19.00 - 21.00",
+    activity: "Kegiatan Belajar Malam",
     type: "regular",
   },
-  {
-    day: "Jumat",
-    time: "08:00 - 12:00",
-    activity: "Kegiatan Belajar Pagi",
-    type: "regular",
-  },
-  {
-    day: "Jumat",
-    time: "14:00 - 17:00",
-    activity: "Kegiatan Belajar Sore",
-    type: "regular",
-  },
+  // {
+  //   day: "Kamis",
+  //   time: "14:00 - 17:00",
+  //   activity: "Kegiatan Belajar Sore",
+  //   type: "regular",
+  // },
+  // {
+  //   day: "Jumat",
+  //   time: "08:00 - 12:00",
+  //   activity: "Kegiatan Belajar Pagi",
+  //   type: "regular",
+  // },
+  // {
+  //   day: "Jumat",
+  //   time: "14:00 - 17:00",
+  //   activity: "Kegiatan Belajar Sore",
+  //   type: "regular",
+  // },
   // Supplementary activities
-  {
-    day: "Sabtu",
-    time: "19:00 - 21:00",
-    activity: "Kegiatan Pendamping (Edukasi dan Kerajinan)",
-    type: "supplementary",
-  },
-  {
-    day: "Minggu",
-    time: "19:00 - 21:00",
-    activity: "Kegiatan Pendamping (Permainan Edukatif)",
-    type: "supplementary",
-  },
+  // {
+  //   day: "Sabtu",
+  //   time: "19:00 - 21:00",
+  //   activity: "Kegiatan Pendamping (Edukasi dan Kerajinan)",
+  //   type: "supplementary",
+  // },
+  // {
+  //   day: "Minggu",
+  //   time: "19:00 - 21:00",
+  //   activity: "Kegiatan Pendamping (Permainan Edukatif)",
+  //   type: "supplementary",
+  // },
 ];
 
 // Note: Jadwal di atas merupakan placeholder. Jadwal resmi RBRA akan diperbarui setelah konfirmasi dari pengelola.
@@ -341,58 +341,58 @@ export const scheduleNote =
 export const galleryImages: GalleryImage[] = [
   {
     id: "gallery-1",
-    src: "/images/gallery/placeholder.webp",
+    src: "/images/activities/bermain.webp",
     alt: "Kegiatan belajar bersama di RBRA Taman Bekapai",
     caption: "Kegiatan belajar bersama",
     category: "edukasi",
   },
   {
     id: "gallery-2",
-    src: "/images/gallery/placeholder.webp",
+    src: "/images/activities/mewarnai.webp",
     alt: "Anak-anak mengikuti kegiatan mewarnai",
     caption: "Kegiatan mewarnai",
     category: "kerajinan",
   },
   {
     id: "gallery-3",
-    src: "/images/gallery/placeholder.webp",
+    src: "/images/activities/edukasi-pemilahan-sampah.webp",
     alt: "Edukasi pemilahan sampah",
     caption: "Edukasi lingkungan",
     category: "edukasi",
   },
   {
     id: "gallery-4",
-    src: "/images/gallery/placeholder.webp",
+    src: "/images/activities/celengan.webp",
     alt: "Kegiatan kerajinan tangan membuat celengan",
     caption: "Membuat celengan",
     category: "kerajinan",
   },
   {
     id: "gallery-5",
-    src: "/images/gallery/placeholder.webp",
+    src: "/images/gallery/bermain.webp",
     alt: "Permainan edukatif bersama",
     caption: "Permainan edukatif",
     category: "permainan",
   },
   {
     id: "gallery-6",
-    src: "/images/gallery/placeholder.webp",
+    src: "/images/gallery/belajar.webp",
     alt: "Kegiatan belajar membaca",
     caption: "Belajar membaca",
     category: "edukasi",
   },
   {
     id: "gallery-7",
-    src: "/images/gallery/placeholder.webp",
-    alt: "Aktivitas bermain kelompok",
-    caption: "Bermain bersama",
-    category: "permainan",
+    src: "/images/gallery/belajar-sejarah.webp",
+    alt: "Aktivitas belajar sejarah",
+    caption: "Belajar sejarah",
+    category: "edukasi",
   },
   {
     id: "gallery-8",
-    src: "/images/gallery/placeholder.webp",
-    alt: "Kegiatan membuat kartu ucapan",
-    caption: "Membuat kartu ucapan",
+    src: "/images/gallery/celengan-aidil.webp",
+    alt: "Kegiatan membuat celengan",
+    caption: "Membuat celengan",
     category: "kerajinan",
   },
   {
@@ -404,25 +404,25 @@ export const galleryImages: GalleryImage[] = [
   },
   {
     id: "gallery-10",
-    src: "/images/gallery/placeholder.webp",
+    src: "/images/gallery/ruang.webp",
     alt: "Area bermain RBRA Taman Bekapai",
-    caption: "Area bermain",
+    caption: "Ruang belajar",
     category: "fasilitas",
   },
-  {
-    id: "gallery-11",
-    src: "/images/gallery/placeholder.webp",
-    alt: "Pojok baca RBRA Taman Bekapai",
-    caption: "Pojok baca",
-    category: "fasilitas",
-  },
-  {
-    id: "gallery-12",
-    src: "/images/gallery/placeholder.webp",
-    alt: "Suasana Taman Bekapai",
-    caption: "Taman Bekapai",
-    category: "fasilitas",
-  },
+  // {
+  //   id: "gallery-11",
+  //   src: "/images/gallery/placeholder.webp",
+  //   alt: "Pojok baca RBRA Taman Bekapai",
+  //   caption: "Pojok baca",
+  //   category: "fasilitas",
+  // },
+  // {
+  //   id: "gallery-12",
+  //   src: "/images/gallery/placeholder.webp",
+  //   alt: "Suasana Taman Bekapai",
+  //   caption: "Taman Bekapai",
+  //   category: "fasilitas",
+  // },
 ];
 
 
@@ -432,40 +432,40 @@ export const achievements: Achievement[] = [
     title: "Hasil Karya Mewarnai",
     description:
       "Koleksi hasil karya mewarnai dari anak-anak peserta kegiatan RBRA.",
-    image: "/images/achievements/placeholder.webp",
+    image: "/images/achievements/mewarnai.webp",
   },
   {
     id: "karya-2",
     title: "Kerajinan Celengan",
     description:
       "Celengan kreatif hasil karya anak-anak dari bahan daur ulang.",
-    image: "/images/achievements/placeholder.webp",
+    image: "/images/achievements/celengan.webp",
   },
   {
     id: "karya-3",
     title: "Kartu Ucapan Hari Guru",
     description:
       "Kartu ucapan yang dibuat anak-anak untuk memperingati Hari Guru.",
-    image: "/images/achievements/placeholder.webp",
+    image: "/images/achievements/surat.webp",
   },
   {
     id: "karya-4",
     title: "Kreasi Origami",
     description: "Berbagai bentuk origami hasil kreativitas anak-anak RBRA.",
-    image: "/images/achievements/placeholder.webp",
+    image: "/images/achievements/kolase.webp",
   },
   {
     id: "karya-5",
     title: "Kolase Kertas",
     description: "Karya kolase dari potongan kertas warna-warni.",
-    image: "/images/achievements/placeholder.webp",
+    image: "/images/achievements/kolase.webp",
   },
-  {
-    id: "karya-6",
-    title: "Gambar Bebas",
-    description: "Ekspresi kreativitas anak-anak melalui gambar bebas.",
-    image: "/images/achievements/placeholder.webp",
-  },
+  // {
+  //   id: "karya-6",
+  //   title: "Gambar Bebas",
+  //   description: "Ekspresi kreativitas anak-anak melalui gambar bebas.",
+  //   image: "/images/achievements/placeholder.webp",
+  // },
 ];
 
 // Footer content

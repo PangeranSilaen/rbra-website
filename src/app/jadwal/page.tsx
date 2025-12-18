@@ -49,12 +49,12 @@ export default function JadwalPage() {
             ))}
           </div>
 
-          <div className="mt-24 p-8 bg-cream-100 border-l-4 border-green-900">
+          {/* <div className="mt-24 p-8 bg-cream-100 border-l-4 border-green-900">
             <Caption>Catatan Penting</Caption>
             <p className="text-charcoal-900 leading-relaxed">
               {scheduleNote}
             </p>
-          </div>
+          </div> */}
         </div>
       </Section>
     </div>
