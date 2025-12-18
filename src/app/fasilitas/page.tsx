@@ -5,6 +5,7 @@ import { Section, EditorialText, Caption } from "@/components/ui/design-system";
 export default function FasilitasPage() {
   return (
     <div className="w-full bg-cream-50">
+      <SnowfallComponent />
       <div className="pt-32 pb-16 px-6 md:px-12">
         <h1 className="text-editorial-h1 mb-6">Fasilitas</h1>
         <p className="text-xl text-charcoal-500 max-w-xl">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import SnowfallComponent from "@/components/Snowfall";
 import { siteConfig } from "@/lib/content";
 
 const playfair = Playfair_Display({
@@ -34,6 +35,7 @@ export default function RootLayout({
       <body
         className={`${playfair.variable} ${inter.variable} antialiased min-h-screen flex flex-col bg-cream-50 text-charcoal-900`}
       >
+        <SnowfallComponent />
         <Navbar />
 
         <main className="flex-1 w-full pt-20">
